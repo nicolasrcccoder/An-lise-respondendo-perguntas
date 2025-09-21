@@ -1,0 +1,38 @@
+-----------------------PERGUNTAS DE NEGÓCIO-----------------------
+
+•Pergunta 1 -Qual o valor total vendido?
+O Valor total vendido foi de  $12,642,502.
+
+
+•Pergunta 2 -Quantas vendas foram realizadas por categoria de produto?
+Primeira Categoria mais vendida foi os suprimentos com 31,27 mil de vendas e com 60,97% das vendas totais.
+Segunda Categoria mais vendida foi de tecnologia com 10,17 mil de vendas e com 19,77% das vendas totais.
+Terceira Categoria mais vendida foi de moveis com 9.88 mil de vendas e com 19,26% das vendas totais. 
+(obs: quase empatado com a categoria de Tecnologia).
+
+
+•Pergunta 3 -Quantas vendas foram realizadas por país considerando a prioridade de entrega?
+os 3 paises que mais venderam e suas prioridades de entrega:
+1 - Estados Unidos com 3069 prioridade alta , 5710  com prioridade média , 437 com prioridade baixa e 783 com prioridade Crítica.
+total de vendas foi de 9,999 mil
+
+2 - Australia com 902 prioridade alta , 1,617 com prioridade média , 97 com prioridade baixa e 221 com prioridade Crítica.
+total de vendas foi de 2837 mil
+
+3 - França com 838 prioridade alta , 1624 com prioridade média , 142 com prioridade baixa e 223 com prioridade Crítica.
+total de vendas foi de 2827 mil
+ 
+•Pergunta 4 -Qual foi a média de desconto nas vendas por subcategoria de produto?
+Ranking da Maior média para a menor :
+1- Tables com 0,29
+2- Binders com 0,18
+3- machines com 0,17
+4- Chairs com 0,16
+5- Bookcases , furnishings e Phones com 0,15
+6- appliances , fasteners e storage com 0,14
+7- envelopes e supplies com 0,13
+8- accessories , labels , art e copiers com 0,12
+9- paper com 0,11
+
+•Pergunta 5 -Quantos Clientes distintos totais?
+o total de Clientes foi de 1,590 
